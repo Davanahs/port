@@ -71,3 +71,10 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+## Security Note
+
+`npm audit` reports moderate vulnerabilities related to `esbuild`,
+which affect only the local development server used by Vite.
+Resolving them requires a major Vite version upgrade that may
+introduce breaking changes. The project currently runs on a stable setup.
